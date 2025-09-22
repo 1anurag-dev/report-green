@@ -1,8 +1,10 @@
+// next.config.mjs
+// @ts-check
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  
+
   reactStrictMode: true,
-  swcMinify: true,
 
   eslint: {
     ignoreDuringBuilds: true,
@@ -15,6 +17,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+
+  productionBrowserSourceMaps: true,
 };
 
 export default nextConfig;
